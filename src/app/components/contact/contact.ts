@@ -1,9 +1,59 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
+import { CustomValidators } from '../../services/custom-validators';
 
 @Component({
-  imports: [],
+  imports: [ReactiveFormsModule],
   selector: 'app-contact',
   styleUrl: './contact.scss',
   templateUrl: './contact.html',
 })
-export class Contact {}
+export class Contact {
+  showNameError = false;
+  showEmailError = false;
+  showMessageError = false;
+  submitError = '';
+
+  private customValidators = inject(CustomValidators);
+
+  contactForm = new FormGroup({
+    name: new FormControl('', { nonNullable: true, validators: [Validators.required, this.customValidators.nameValidator] }),
+    email: new FormControl('', { nonNullable: true, validators: [Validators.required, this.customValidators.emailValidator] }),
+    message: new FormControl('', { nonNullable: true, validators: [Validators.required, this.customValidators.messageValidator] }),
+    privacy: new FormControl(false, { nonNullable: true, validators: [Validators.requiredTrue] }),
+  });
+
+  get canSubmit(): boolean {
+    const { name, email, message, privacy } = this.contactForm.controls;
+    return !!name.value.trim() && !!email.value.trim() && !!message.value.trim() && privacy.value;
+  }
+
+  onNameBlur() {
+    this.showNameError = !this.contactForm.controls.name.value.trim();
+  }
+
+  onEmailBlur() {
+    this.showEmailError = !this.contactForm.controls.email.value.trim();
+  }
+
+  onMessageBlur() {
+    this.showMessageError = !this.contactForm.controls.message.value.trim();
+  }
+
+  onSubmit(event: Event) {
+    event.preventDefault();
+
+    const { name, email, message, privacy } = this.contactForm.controls;
+    if (!this.canSubmit) return;
+
+    if (name.invalid) {
+      this.submitError = 'Name needs at least 3 letters.';
+    } else if (email.invalid) {
+      this.submitError = 'Please enter a valid email address.';
+    } else if (message.invalid) {
+      this.submitError = 'Message needs at least 3 letters.';
+    } else {
+      this.submitError = '';
+    }
+  }
+}

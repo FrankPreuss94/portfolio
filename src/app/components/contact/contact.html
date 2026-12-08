@@ -11,30 +11,49 @@
                     Need a Frontend developer? <span>Let's talk!</span></p>
 
             </div>
-            <div class="forms_wrapper">
-                <div class="form_row">
+            <form class="forms_wrapper" [formGroup]="contactForm" (ngSubmit)="onSubmit($event)" novalidate>
+                <div class="form_row" [class.has-error]="showNameError">
                     <h5>Whats's your name?</h5>
-                    <input placeholder="Your name goes here" type="text">
+                    <input
+                        formControlName="name"
+                        [placeholder]="showNameError ? 'Oops! it seems your name is missing' : 'Your name goes here'"
+                        type="text"
+                        (focus)="showNameError = false"
+                        (blur)="onNameBlur()"
+                    >
                 </div>
-                <div class="form_row">
+                <div class="form_row" [class.has-error]="showEmailError">
                     <h5>Whats's your email?</h5>
-                    <input placeholder="youremail@email.com" type="text">
+                    <input
+                        formControlName="email"
+                        [placeholder]="showEmailError ? 'Hoppla! your email is required' : 'youremail@email.com'"
+                        type="email"
+                        (focus)="showEmailError = false"
+                        (blur)="onEmailBlur()"
+                    >
                 </div>
-                <div class="form_row">
+                <div class="form_row" [class.has-error]="showMessageError">
                     <h5>How can I help you?</h5>
-                    <input placeholder="Hello Frank, i am interested in..." type="text">
+                    <input
+                        formControlName="message"
+                        [placeholder]="showMessageError ? 'What do you need to develop?' : 'Hello Frank, i am interested in...'"
+                        type="text"
+                        (focus)="showMessageError = false"
+                        (blur)="onMessageBlur()"
+                    >
                 </div>
+                <div class="form_error" role="alert" aria-live="polite">{{ submitError }}</div>
                 <div class="privacy">
-                    <input class="privacy_check" type="checkbox" name="privacy-policy" id="privacy-policy">
+                    <input class="privacy_check" type="checkbox" formControlName="privacy" name="privacy-policy" id="privacy-policy">
                     <div class="privacy_text">
                         <p>I've read the <a href="">privacy policy</a> and agree to the processing of my data as
                             outlined.</p>
                     </div>
                 </div>
                 <div class="submit">
-                    <button>Say Hello ;)</button>
+                    <button type="submit" [disabled]="!canSubmit">Say Hello ;)</button>
                 </div>
-            </div>
+            </form>
         </div>
     </div>
 </section>

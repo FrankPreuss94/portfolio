@@ -77,12 +77,29 @@
             background-color: transparent;
             border: none;
             font-size: 18px;
+            color: white;
             @include mixins.karla4;
+        }
+
+        &.has-error input::placeholder {
+            color: #e86f6f;
+            opacity: 1;
         }
     }
 
     input::placeholder {
         color: rgba(255, 255, 255, 0.8);
+    }
+
+    .form_error {
+        height: 28px;
+        display: flex;
+        align-items: center;
+        overflow: hidden;
+        white-space: nowrap;
+        color: #e86f6f;
+        font-size: 14px;
+        @include mixins.karla4;
     }
 
     .privacy {
@@ -140,11 +157,17 @@
             font-size: 18px;
             @include mixins.karla4;
             color: rgba(255, 255, 255, 0.8);
+            cursor: default;
 
-            &:hover {
-                // anpassen -> erst wenn alles korrekt ausgefüllt
-                border-color: var.$color-primary;
-                color: var.$color-primary;
+            &:not(:disabled) {
+                border-color: white;
+                color: white;
+                cursor: pointer;
+
+                &:hover {
+                    border-color: var.$color-primary;
+                    color: var.$color-primary;
+                }
             }
         }
     }
