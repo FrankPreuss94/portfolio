@@ -4,9 +4,7 @@
 header {
     height: 96px;
     width: 100%;
-    background: linear-gradient(to bottom,
-            rgba(0, 0, 0, 0.6) 14%,
-            rgba(0, 0, 0, 0) 84%);
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6) 14%, rgba(0, 0, 0, 0) 84%);
     display: flex;
     justify-content: center;
     padding-inline: 96px;
@@ -59,10 +57,71 @@ header.scrolled {
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
 
-    >img {
-        width: 84px;
-        height: 28px;
+.language_toggle {
+    position: relative;
+    width: 84px;
+    height: 28px;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    border: 1px solid var.$color-primary;
+    border-radius: 100px;
+    background: transparent;
+    color: var.$color-primary;
+    cursor: pointer;
+    transition: border-color 180ms ease;
+
+    span:not(.language_toggle_thumb) {
+        z-index: 1;
+        font-size: 15px;
+        line-height: 1;
+        text-align: center;
+        @include mixins.fira4;
+        transition: color 180ms ease;
+    }
+
+    .language_toggle_thumb {
+        position: absolute;
+        inset: -1px auto -1px -1px;
+        width: 44px;
+        border-radius: 100px;
+        background: var.$color-primary;
+        transition: transform 220ms ease;
+    }
+
+    &:not(.is-german) span:nth-child(1),
+    &.is-german span:nth-child(2) {
+        color: white;
+        @include mixins.fira7;
+    }
+
+    &:not(.is-german) span:nth-child(2),
+    &.is-german span:nth-child(1) {
+        color: var.$color-primary-half;
+    }
+
+    &:hover:not(.is-german) span:nth-child(2),
+    &.is-german:hover span:nth-child(1),
+    &:focus-visible:not(.is-german) span:nth-child(2),
+    &.is-german:focus-visible span:nth-child(1) {
+        color: var.$color-primary;
+    }
+
+    &.is-german .language_toggle_thumb {
+        transform: translateX(calc(100% - 4px));
+    }
+
+    &:hover,
+    &:focus-visible {
+        border-color: white;
+    }
+
+    &:focus-visible {
+        outline: 2px solid white;
+        outline-offset: 3px;
     }
 }
 
@@ -98,7 +157,6 @@ header.scrolled {
 }
 
 @media (max-width: 768px) {
-
     header {
         height: 96px;
         padding-inline: 16px;
@@ -163,9 +221,7 @@ header.scrolled {
         align-items: center;
         gap: 20px;
 
-        background: linear-gradient(135deg,
-                rgba(28, 28, 28, 0.95),
-                rgba(8, 70, 59, 0.95));
+        background: linear-gradient(135deg, rgba(28, 28, 28, 0.95), rgba(8, 70, 59, 0.95));
         border: 1px solid var.$color-primary;
         border-radius: 30px;
         opacity: 0;
@@ -185,9 +241,7 @@ header.scrolled {
             font-size: 20px;
         }
 
-        .mobile_language_switch {
-            width: 70px;
-            height: auto;
+        .mobile_language_toggle {
             margin-top: 4px;
         }
 

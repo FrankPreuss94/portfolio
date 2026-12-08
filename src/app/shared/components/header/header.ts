@@ -1,7 +1,8 @@
 import { Component, HostListener } from '@angular/core';
+import { RouterLink } from '@angular/router';
 
 @Component({
-  imports: [],
+  imports: [RouterLink],
   selector: 'app-header',
   styleUrl: './header.scss',
   templateUrl: './header.html',
@@ -10,6 +11,7 @@ export class Header {
 
   menuOpen = false;
   headerScrolled = false;
+  language: 'en' | 'de' = 'en';
 
   @HostListener('window:scroll')
   onWindowScroll() {
@@ -37,5 +39,13 @@ export class Header {
 
   closeMenu() {
     this.menuOpen = false;
+  }
+
+  toggleLanguage() {
+    this.language = this.language === 'en' ? 'de' : 'en';
+  }
+
+  scrollToTop() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 }

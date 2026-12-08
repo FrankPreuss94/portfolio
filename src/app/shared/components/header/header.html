@@ -2,34 +2,56 @@
     <div class="content_wrapper">
 
         <nav class="desktop_nav">
-            <img src="./assets/images/language_switch.png" alt="language switch">
+            <button
+                class="language_toggle"
+                type="button"
+                [class.is-german]="language === 'de'"
+                [attr.aria-label]="language === 'en' ? 'Switch language to German' : 'Switch language to English'"
+                [attr.aria-pressed]="language === 'de'"
+                (click)="toggleLanguage()"
+            >
+                <span>EN</span>
+                <span>DE</span>
+                <span class="language_toggle_thumb" aria-hidden="true"></span>
+            </button>
             <div class="links">
-                <a href="#about">About me</a>
+                <a [routerLink]="['/']" fragment="about">About me</a>
                 <img src="./assets/images/radio_button_unchecked.png" alt="">
             </div>
             <div class="links">
-                <a href="#skills">Skills</a>
+                <a [routerLink]="['/']" fragment="skills">Skills</a>
                 <img src="./assets/images/radio_button_unchecked.png" alt="">
             </div>
             <div class="links">
-                <a href="#projects">Projects</a>
+                <a [routerLink]="['/']" fragment="projects">Projects</a>
                 <img src="./assets/images/radio_button_unchecked.png" alt="">
             </div>
         </nav>
-        <a class="desktop_logo_link" href="#hero">
+        <a class="desktop_logo_link" [routerLink]="['/']" (click)="scrollToTop()">
             <img class="logo desktop_logo" src="./assets/images/logo.png" alt="logo">
         </a>
         <button class="menu_button" [class.menu-open]="menuOpen" (click)="toggleMenu()">
             <img src="./assets/images/menu.png" alt="">
         </button>
-        <a class="mobile_logo_link" href="#hero">
+        <a class="mobile_logo_link" [routerLink]="['/']" (click)="scrollToTop()">
             <img class="logo mobile_logo" src="./assets/images/logo_small.png" alt="logo">
         </a>
         <nav class="mobile_nav" [class.menu-open]="menuOpen">
-            <a href="#about" (click)="closeMenu()">About me</a>
-            <a href="#skills" (click)="closeMenu()">Skills</a>
-            <a href="#projects" (click)="closeMenu()">Projects</a>
-            <img class="mobile_language_switch" src="./assets/images/language_switch.png" alt="language switch">
+            <a [routerLink]="['/']" fragment="about" (click)="closeMenu()">About me</a>
+            <a [routerLink]="['/']" fragment="skills" (click)="closeMenu()">Skills</a>
+            <a [routerLink]="['/']" fragment="projects" (click)="closeMenu()">Projects</a>
+            <button
+                class="language_toggle mobile_language_toggle"
+                type="button"
+                [class.is-german]="language === 'de'"
+                [attr.aria-label]="language === 'en' ? 'Switch language to German' : 'Switch language to English'"
+                [attr.aria-pressed]="language === 'de'"
+                (click)="toggleLanguage()"
+            >
+                <span>EN</span>
+                <span>DE</span>
+                <span class="language_toggle_thumb" aria-hidden="true"></span>
+            </button>
         </nav>
     </div>
 </header>
