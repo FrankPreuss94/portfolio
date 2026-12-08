@@ -48,15 +48,12 @@
         position: absolute;
         left: -46px;
         top: 30px;
-
         width: 100%;
         height: 100%;
-
-        background-image: url('/assets/images/pattern_about.png');
+        background-image: url('../../../../public/assets/images/pattern_about.png');
         background-repeat: no-repeat;
         background-size: contain;
         background-position: center;
-
         opacity: 0;
         z-index: 0;
     }
@@ -129,25 +126,23 @@
             position: absolute;
             left: -50px;
             top: 2px;
-
             width: 24px;
             height: 24px;
-
             background-repeat: no-repeat;
             background-position: center;
             background-size: contain;
         }
 
         &.li_one::before {
-            background-image: url('/assets/images/location_on.png');
+            background-image: url('../../../../public/assets/images/location_on.png');
         }
 
         &.li_two::before {
-            background-image: url('/assets/images/cognition.png');
+            background-image: url('../../../../public/assets/images/cognition.png');
         }
 
         &.li_three::before {
-            background-image: url('/assets/images/new_releases.png');
+            background-image: url('../../../../public/assets/images/new_releases.png');
         }
     }
 }

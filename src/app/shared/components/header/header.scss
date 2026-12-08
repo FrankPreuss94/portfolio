@@ -27,8 +27,8 @@ header.scrolled {
     width: 100%;
     max-width: 1440px;
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    position: relative;
 }
 
 .logo {
@@ -41,7 +41,9 @@ header.scrolled {
 }
 
 .desktop_logo_link {
-    display: block;
+    position: absolute;
+    right: 0;
+    top: 25%;
 }
 
 .mobile_logo,

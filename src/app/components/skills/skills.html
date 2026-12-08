@@ -6,10 +6,11 @@
                 <div class="skills_text">
                     <h2>Skill Set</h2>
                     <div class="text_box">
-                        <p class="skills_intro">A short introduction of your skills. Highlight your experience of using
-                            different front-end
+                        <p class="skills_intro">
+                            A short introduction of your skills. Highlight your experience of using different front-end
                             technologies and emphasise your openness to learning and adapting to new technologies. Show
-                            how important it is for you to keep up with the rapid changes in web development.</p>
+                            how important it is for you to keep up with the rapid changes in web development.
+                        </p>
                     </div>
                     <div class="other_skills">
                         <h5>You need <span>another skill?</span></h5>
@@ -20,11 +21,44 @@
             </div>
 
             <div class="skill_icons">
-                @for (skill of skills; track skill){
-                <div class="Skill_icn_wrap">
-                    <img src="{{skill.src}}" alt="{{skill.name}}">
-                    <p>{{skill.name}}</p>
-                </div>
+                @for (skill of skills; track skill) {
+                    @if (skill.name === 'Growth mindset') {
+                        <div
+                            class="Skill_icn_wrap growth_skill"
+                            [class.bubble-open]="bubbleOpen"
+                            (click)="toggleBubble()"
+                        >
+                            <div class="bubble">
+                                <p>
+                                    I have a special <br />
+                                    interest in learning
+                                </p>
+
+                                <div class="interested">
+                                    <div class="i_skill_wrap">
+                                        <img src="./assets/images/tech_icons/interested_in/React.svg" alt="React" />
+                                        <p>React</p>
+                                    </div>
+                                    <div class="i_skill_wrap">
+                                        <img src="./assets/images/tech_icons/interested_in/Vue_Js.svg" alt="vue.js" />
+                                        <p>Vue.js</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <img src="{{ skill.src }}" alt="{{ skill.name }}" />
+                            <div class="skill_name_wrap">
+                                <p>{{ skill.name }}</p>
+                            </div>
+                        </div>
+                    } @else {
+                        <div class="Skill_icn_wrap">
+                            <img src="{{ skill.src }}" alt="{{ skill.name }}" />
+                            <div class="skill_name_wrap">
+                                <p>{{ skill.name }}</p>
+                            </div>
+                        </div>
+                    }
                 }
             </div>
         </div>
