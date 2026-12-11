@@ -30,7 +30,7 @@
 
 .carousel_wrapper {
     width: 100%;
-    height: 320px;
+    height: 380px;
     position: relative;
     overflow: visible;
 
@@ -47,16 +47,12 @@
 
     &::before {
         left: 0;
-        background: linear-gradient(to right,
-                rgba(28, 28, 28, 1),
-                rgba(28, 28, 28, 0));
+        background: linear-gradient(to right, rgba(28, 28, 28, 1), rgba(28, 28, 28, 0));
     }
 
     &::after {
         right: 0;
-        background: linear-gradient(to left,
-                rgba(28, 28, 28, 1),
-                rgba(28, 28, 28, 0));
+        background: linear-gradient(to left, rgba(28, 28, 28, 1), rgba(28, 28, 28, 0));
     }
 }
 
@@ -94,8 +90,8 @@
 
     .quote_mark {
         position: absolute;
-        top: -5px;
-        left: -60px;
+        top: -10px;
+        left: -45px;
         width: 89px;
         height: 64px;
         background-image: url('/assets/images/quotes.png');
@@ -107,29 +103,25 @@
 }
 
 .slider.center {
-    transform:
-        translate(-50%, -50%) scale(1);
+    transform: translate(-50%, -50%) scale(1);
     opacity: 1;
     z-index: 3;
     cursor: default;
 }
 
 .slider.left {
-    transform:
-        translate(calc(-50% - var(--slider-offset)), -50%) scale(0.92);
+    transform: translate(calc(-50% - var(--slider-offset)), -50%) scale(0.92);
     opacity: 0.45;
     z-index: 2;
 }
 
 .slider.right {
-    transform:
-        translate(calc(-50% + var(--slider-offset)), -50%) scale(0.92);
+    transform: translate(calc(-50% + var(--slider-offset)), -50%) scale(0.92);
     opacity: 0.45;
     z-index: 2;
 }
 
 .carousel.is-next {
-
     .slider {
         transition: none;
     }
@@ -151,64 +143,52 @@
 }
 
 @keyframes next-center-left {
-
     from {
-        transform:
-            translate(-50%, -50%) scale(1);
+        transform: translate(-50%, -50%) scale(1);
         opacity: 1;
     }
 
     to {
-        transform:
-            translate(calc(-50% - var(--slider-offset)), -50%) scale(0.92);
+        transform: translate(calc(-50% - var(--slider-offset)), -50%) scale(0.92);
         opacity: 0.45;
     }
 }
 
 @keyframes next-right-center {
-
     from {
-        transform:
-            translate(calc(-50% + var(--slider-offset)), -50%) scale(0.92);
+        transform: translate(calc(-50% + var(--slider-offset)), -50%) scale(0.92);
         opacity: 0.45;
     }
 
     to {
-        transform:
-            translate(-50%, -50%) scale(1);
+        transform: translate(-50%, -50%) scale(1);
         opacity: 1;
     }
 }
 
 @keyframes next-left-right {
-
     0% {
-        transform:
-            translate(calc(-50% - var(--slider-offset)), -50%) scale(0.92);
+        transform: translate(calc(-50% - var(--slider-offset)), -50%) scale(0.92);
         opacity: 0.45;
     }
 
     45% {
-        transform:
-            translate(calc(-50% - var(--slider-exit)), -50%) scale(0.92);
+        transform: translate(calc(-50% - var(--slider-exit)), -50%) scale(0.92);
         opacity: 0;
     }
 
     46% {
-        transform:
-            translate(calc(-50% + var(--slider-exit)), -50%) scale(0.92);
+        transform: translate(calc(-50% + var(--slider-exit)), -50%) scale(0.92);
         opacity: 0;
     }
 
     100% {
-        transform:
-            translate(calc(-50% + var(--slider-offset)), -50%) scale(0.92);
+        transform: translate(calc(-50% + var(--slider-offset)), -50%) scale(0.92);
         opacity: 0.45;
     }
 }
 
 .carousel.is-previous {
-
     .slider {
         transition: none;
     }
@@ -230,58 +210,47 @@
 }
 
 @keyframes previous-center-right {
-
     from {
-        transform:
-            translate(-50%, -50%) scale(1);
+        transform: translate(-50%, -50%) scale(1);
         opacity: 1;
     }
 
     to {
-        transform:
-            translate(calc(-50% + var(--slider-offset)), -50%) scale(0.92);
+        transform: translate(calc(-50% + var(--slider-offset)), -50%) scale(0.92);
         opacity: 0.45;
     }
 }
 
 @keyframes previous-left-center {
-
     from {
-        transform:
-            translate(calc(-50% - var(--slider-offset)), -50%) scale(0.92);
+        transform: translate(calc(-50% - var(--slider-offset)), -50%) scale(0.92);
         opacity: 0.45;
     }
 
     to {
-        transform:
-            translate(-50%, -50%) scale(1);
+        transform: translate(-50%, -50%) scale(1);
         opacity: 1;
     }
 }
 
 @keyframes previous-right-left {
-
     0% {
-        transform:
-            translate(calc(-50% + var(--slider-offset)), -50%) scale(0.92);
+        transform: translate(calc(-50% + var(--slider-offset)), -50%) scale(0.92);
         opacity: 0.45;
     }
 
     45% {
-        transform:
-            translate(calc(-50% + var(--slider-exit)), -50%) scale(0.92);
+        transform: translate(calc(-50% + var(--slider-exit)), -50%) scale(0.92);
         opacity: 0;
     }
 
     46% {
-        transform:
-            translate(calc(-50% - var(--slider-exit)), -50%) scale(0.92);
+        transform: translate(calc(-50% - var(--slider-exit)), -50%) scale(0.92);
         opacity: 0;
     }
 
     100% {
-        transform:
-            translate(calc(-50% - var(--slider-offset)), -50%) scale(0.92);
+        transform: translate(calc(-50% - var(--slider-offset)), -50%) scale(0.92);
         opacity: 0.45;
     }
 }
@@ -373,7 +342,6 @@
 }
 
 @media (max-width: 1000px) {
-
     .testimonials {
         padding-inline: 32px;
     }
@@ -402,13 +370,11 @@
 }
 
 @media (max-width: 700px) {
-
     .testimonials {
         padding-inline: 16px;
     }
 
     .testimonials_wrapper {
-
         h2 {
             font-size: 24px;
             line-height: 1.25;
