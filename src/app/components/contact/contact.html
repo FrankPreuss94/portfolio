@@ -44,7 +44,9 @@
                 </div>
                 <div class="form_error" role="alert" aria-live="polite">{{ submitError }}</div>
                 <div class="privacy">
-                    <input class="privacy_check" type="checkbox" formControlName="privacy" name="privacy-policy" id="privacy-policy">
+                    <label class="privacy_check_wrap">
+                        <input class="privacy_check" type="checkbox" formControlName="privacy" name="privacy-policy" id="privacy-policy">
+                    </label>
                     <div class="privacy_text">
                         <p>I've read the <a href="">privacy policy</a> and agree to the processing of my data as
                             outlined.</p>
