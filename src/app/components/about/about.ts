@@ -1,16 +1,16 @@
 import { Component } from '@angular/core';
+import { TranslatePipe } from '@ngx-translate/core';
 
 @Component({
-  imports: [],
-  selector: 'app-about',
-  styleUrl: './about.scss',
-  templateUrl: './about.html',
+    imports: [TranslatePipe],
+    selector: 'app-about',
+    styleUrl: './about.scss',
+    templateUrl: './about.html',
 })
 export class About {
+    patternVisible = false;
 
-  patternVisible = false;
-
-  showPattern() {
-    this.patternVisible = true;
-  }
+    showPattern() {
+        this.patternVisible = true;
+    }
 }

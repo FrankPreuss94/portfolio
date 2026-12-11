@@ -1,6 +1,5 @@
 <header [class.scrolled]="headerScrolled">
     <div class="content_wrapper">
-
         <nav class="desktop_nav">
             <button
                 class="language_toggle"
@@ -15,31 +14,32 @@
                 <span class="language_toggle_thumb" aria-hidden="true"></span>
             </button>
             <div class="links">
-                <a [routerLink]="['/']" fragment="about">About me</a>
-                <img src="./assets/images/radio_button_unchecked.png" alt="">
+                <a [routerLink]="['/']" fragment="about">{{ 'nav.about' | translate }}</a>
+                <img src="./assets/images/radio_button_unchecked.png" alt="" />
             </div>
             <div class="links">
-                <a [routerLink]="['/']" fragment="skills">Skills</a>
-                <img src="./assets/images/radio_button_unchecked.png" alt="">
+                <a [routerLink]="['/']" fragment="skills">{{ 'nav.skills' | translate }}</a>
+                <img src="./assets/images/radio_button_unchecked.png" alt="" />
             </div>
             <div class="links">
-                <a [routerLink]="['/']" fragment="projects">Projects</a>
-                <img src="./assets/images/radio_button_unchecked.png" alt="">
+                <a [routerLink]="['/']" fragment="projects">{{ 'nav.projects' | translate }}</a>
+                <img src="./assets/images/radio_button_unchecked.png" alt="" />
             </div>
         </nav>
         <a class="desktop_logo_link" [routerLink]="['/']" (click)="scrollToTop()">
-            <img class="logo desktop_logo" src="./assets/images/logo.png" alt="logo">
+            <img class="logo desktop_logo" src="./assets/images/logo.png" alt="logo" />
         </a>
         <button class="menu_button" [class.menu-open]="menuOpen" (click)="toggleMenu()">
-            <img src="./assets/images/menu.png" alt="">
+            <img src="./assets/images/menu.png" alt="" />
         </button>
         <a class="mobile_logo_link" [routerLink]="['/']" (click)="scrollToTop()">
-            <img class="logo mobile_logo" src="./assets/images/logo_small.png" alt="logo">
+            <img class="logo mobile_logo" src="./assets/images/logo_small.png" alt="logo" />
         </a>
+
         <nav class="mobile_nav" [class.menu-open]="menuOpen">
-            <a [routerLink]="['/']" fragment="about" (click)="closeMenu()">About me</a>
-            <a [routerLink]="['/']" fragment="skills" (click)="closeMenu()">Skills</a>
-            <a [routerLink]="['/']" fragment="projects" (click)="closeMenu()">Projects</a>
+            <a [routerLink]="['/']" fragment="about" (click)="closeMenu()">{{ 'nav.about' | translate }}</a>
+            <a [routerLink]="['/']" fragment="skills" (click)="closeMenu()">{{ 'nav.skills' | translate }}</a>
+            <a [routerLink]="['/']" fragment="projects" (click)="closeMenu()">{{ 'nav.projects' | translate }}</a>
             <button
                 class="language_toggle mobile_language_toggle"
                 type="button"

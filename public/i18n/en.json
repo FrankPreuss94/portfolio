@@ -1,0 +1,41 @@
+{
+    "nav": {
+        "about": "About me",
+        "skills": "Skills",
+        "projects": "Projects"
+    },
+    "hero": {
+        "role": "Frontend Developer",
+        "checkWork": "Check my work",
+        "contact": "Contact me",
+        "banner": {
+            "remote": "Available for remote work",
+            "role": "Frontend Developer",
+            "location": "Based in Essen",
+            "availability": "Open to work"
+        }
+    },
+    "about": {
+        "kicker": "Who I Am",
+        "about": "About me",
+        "intro": "Hey, I'm Frank! I'm an aspiring Fullstack Developer with a growing passion for building modern web applications. I enjoy turning ideas into functional, user-friendly solutions and continuously expanding my knowledge of web technologies.",
+        "location": "Based in Essen, Germany. Open to remote and hybrid opportunities.",
+        "learning": "I'm curious by nature and enjoy exploring new technologies and approaches. I'm always looking to improve my skills, learn from others and put new knowledge into practice.",
+        "approach": "I approach challenges with curiosity and a structured mindset. I enjoy breaking down complex problems into smaller steps, exploring different solutions and finding practical ways to achieve the best possible result. I'm also a team player who values communication and collaboration."
+    },
+    "skills": {
+        "sectionTitle": "Technologies",
+        "title": "Skill Set",
+        "intro": "My current skill set focuses on modern frontend development. During my training, I've gained hands-on experience through practical projects and developed a solid understanding of building modern, user-friendly web applications.",
+        "backend": "I'm looking forward to expanding my knowledge with backend technologies and continuing to grow as a Fullstack Developer.",
+        "tagline": "Always learning, always improving.",
+        "closing": "I'm open to exploring new technologies and building on my existing skills.",
+        "otherSkillsPrefix": "You need",
+        "otherSkillsHighlight": "another skill?",
+        "contactText": "Feel free to contact me. I look forward to expanding on my previous knowledge.",
+        "contactButton": "Let's Talk",
+        "bubbleLine1": "I have a special",
+        "bubbleLine2": "interest in learning",
+        "growthMindset": "Growth mindset"
+    }
+}

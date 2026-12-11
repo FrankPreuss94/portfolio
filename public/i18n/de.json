@@ -1,0 +1,41 @@
+{
+    "nav": {
+        "about": "Über mich",
+        "skills": "Fähigkeiten",
+        "projects": "Projekte"
+    },
+    "hero": {
+        "role": "Frontend-Entwickler",
+        "checkWork": "Projekte ansehen",
+        "contact": "Kontakt aufnehmen",
+        "banner": {
+            "remote": "Offen für Remote-Arbeit",
+            "role": "Frontend-Entwickler",
+            "location": "Wohnhaft in Essen",
+            "availability": "Offen für neue Projekte"
+        }
+    },
+    "about": {
+        "kicker": "Wer ich bin",
+        "about": "Über mich",
+        "intro": "Hey, ich bin Frank! Als angehender Fullstack-Entwickler entdecke ich immer mehr meine Begeisterung für moderne Webanwendungen. Ich setze Ideen gern in funktionale, benutzerfreundliche Lösungen um und erweitere dabei kontinuierlich mein Wissen über Webtechnologien.",
+        "location": "Ich lebe in Essen und bin offen für Remote- und Hybrid-Tätigkeiten.",
+        "learning": "Ich bin neugierig und entdecke gern neue Technologien und Ansätze. Dabei möchte ich meine Fähigkeiten verbessern, von anderen lernen und neues Wissen direkt in die Praxis umsetzen.",
+        "approach": "Herausforderungen gehe ich neugierig und strukturiert an. Komplexe Probleme teile ich gern in kleinere Schritte auf, prüfe verschiedene Lösungswege und suche nach einer praktischen Lösung. Außerdem arbeite ich gern im Team und schätze klare Kommunikation und Zusammenarbeit."
+    },
+    "skills": {
+        "sectionTitle": "Technologien",
+        "title": "Fähigkeiten",
+        "intro": "Mein Schwerpunkt liegt auf moderner Frontend-Entwicklung. Während meiner Weiterbildung habe ich praktische Erfahrung in Projekten gesammelt und ein gutes Verständnis für moderne, benutzerfreundliche Webanwendungen entwickelt.",
+        "backend": "Ich freue mich darauf, mein Wissen um Backend-Technologien zu erweitern und mich zum Fullstack-Entwickler weiterzuentwickeln.",
+        "tagline": "Immer lernen, immer besser werden.",
+        "closing": "Ich bin offen dafür, neue Technologien auszuprobieren und meine Fähigkeiten weiter auszubauen.",
+        "otherSkillsPrefix": "Du brauchst",
+        "otherSkillsHighlight": "noch eine Fähigkeit?",
+        "contactText": "Melde dich gern bei mir. Ich freue mich darauf, mein bisheriges Wissen zu erweitern.",
+        "contactButton": "Lass uns sprechen",
+        "bubbleLine1": "Ich lerne",
+        "bubbleLine2": "besonders gern dazu",
+        "growthMindset": "Lernbereitschaft"
+    }
+}

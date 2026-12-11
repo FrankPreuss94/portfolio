@@ -2,30 +2,27 @@
     <div class="content_wrapper">
         <div class="skills_wrapper">
             <div class="skills_text_wrapper">
-                <p class="section_title">Technologies</p>
+                <p class="section_title">{{ 'skills.sectionTitle' | translate }}</p>
                 <div class="skills_text">
-                    <h2>Skill Set</h2>
+                    <h2>{{ 'skills.title' | translate }}</h2>
                     <div class="text_box">
                         <p class="skills_intro">
-                            My current skill set focuses on modern frontend development. During my training, I've gained
-                            hands-on experience through practical projects and developed a solid understanding of
-                            building modern, user-friendly web applications.
+                            {{ 'skills.intro' | translate }}
                             <br />
-                            I'm looking forward to expanding my knowledge with backend technologies and continuing to
-                            grow as a Fullstack Developer.
+                            {{ 'skills.backend' | translate }}
                             <br />
                             <br />
-                            <span>Always learning, always improving.</span>
+                            <span>{{ 'skills.tagline' | translate }}</span>
                             <br />
                             <br />
-                            I'm open to exploring new technologies and building on my existing skills.
+                            {{ 'skills.closing' | translate }}
                         </p>
                     </div>
                     <div class="other_skills">
-                        <h5>You need <span>another skill?</span></h5>
-                        <p>Feel free to contact me. I look forward to expanding on my previous knowledge.</p>
+                        <h5>{{ 'skills.otherSkillsPrefix' | translate }} <span>{{ 'skills.otherSkillsHighlight' | translate }}</span></h5>
+                        <p>{{ 'skills.contactText' | translate }}</p>
                     </div>
-                    <button [routerLink]="['/']" fragment="contact">Let's Talk</button>
+                    <button [routerLink]="['/']" fragment="contact">{{ 'skills.contactButton' | translate }}</button>
                 </div>
             </div>
 
@@ -39,8 +36,8 @@
                         >
                             <div class="bubble">
                                 <p>
-                                    I have a special <br />
-                                    interest in learning
+                                    {{ 'skills.bubbleLine1' | translate }} <br />
+                                    {{ 'skills.bubbleLine2' | translate }}
                                 </p>
 
                                 <div class="interested">
@@ -55,9 +52,9 @@
                                 </div>
                             </div>
 
-                            <img src="{{ skill.src }}" alt="{{ skill.name }}" />
+                            <img src="{{ skill.src }}" [alt]="'skills.growthMindset' | translate" />
                             <div class="skill_name_wrap">
-                                <p>{{ skill.name }}</p>
+                                <p>{{ 'skills.growthMindset' | translate }}</p>
                             </div>
                         </div>
                     } @else {
