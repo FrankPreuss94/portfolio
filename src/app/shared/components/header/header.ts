@@ -14,6 +14,15 @@ export class Header {
     language: 'en' | 'de' = 'en';
     private translate = inject(TranslateService);
 
+    constructor() {
+        const savedLanguage = window.localStorage.getItem('portfolio-language');
+
+        if (savedLanguage === 'en' || savedLanguage === 'de') {
+            this.language = savedLanguage;
+            this.translate.use(savedLanguage);
+        }
+    }
+
     @HostListener('window:scroll')
     onWindowScroll() {
         const hero = document.querySelector('.hero');
@@ -41,6 +50,7 @@ export class Header {
 
     toggleLanguage() {
         this.language = this.language === 'en' ? 'de' : 'en';
+        window.localStorage.setItem('portfolio-language', this.language);
         this.translate.use(this.language);
     }
 

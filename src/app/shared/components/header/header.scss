@@ -52,11 +52,12 @@ header.scrolled {
 
 .desktop_nav {
     height: 30px;
-    width: 400px;
+    width: max-content;
     font-size: 20px;
     display: flex;
-    justify-content: space-between;
+    justify-content: flex-start;
     align-items: center;
+    gap: clamp(20px, 2vw, 30px);
 }
 
 .language_toggle {
@@ -133,6 +134,7 @@ header.scrolled {
     a {
         text-decoration: none;
         color: white;
+        white-space: nowrap;
         @include mixins.fira4;
     }
 
@@ -153,6 +155,14 @@ header.scrolled {
             opacity: 1;
             visibility: visible;
         }
+    }
+}
+
+@media (min-width: 769px) and (max-width: 900px) {
+    .desktop_nav {
+        max-width: calc(100% - 112px);
+        gap: clamp(12px, 1.8vw, 16px);
+        font-size: clamp(16px, 2vw, 18px);
     }
 }
 

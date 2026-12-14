@@ -173,7 +173,7 @@
         }
 
         h2 {
-            font-size: 50px;
+            font-size: clamp(1.5rem, 8vw, 3rem);
             margin-bottom: 32px;
         }
     }

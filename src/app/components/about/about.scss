@@ -154,7 +154,7 @@
         padding-inline: 16px;
 
         h2 {
-            font-size: 56px;
+            font-size: clamp(1.5rem, 8vw, 3rem);
         }
     }
 

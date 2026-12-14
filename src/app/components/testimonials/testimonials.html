@@ -22,13 +22,17 @@
                             </p>
                             <div class="testimonial_author">
                                 <div class="line"></div>
-                                <p>{{ testimonial.author }} - {{ 'testimonials.teamPartner' | translate }} ({{ testimonial.project }})</p>
+                                <p>{{ testimonial.author }} - {{ 'testimonials.teamPartner' | translate }}</p>
                             </div>
                         </div>
                     }
                 </div>
                 <div class="carousel_buttons">
-                    <button class="arrow_button" (click)="previous()" [attr.aria-label]="'testimonials.previous' | translate">
+                    <button
+                        class="arrow_button"
+                        (click)="previous()"
+                        [attr.aria-label]="'testimonials.previous' | translate"
+                    >
                         <img src="./assets/images/arrow_back.png" [alt]="'testimonials.previous' | translate" />
                     </button>
                     <div class="dots">
