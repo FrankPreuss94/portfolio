@@ -1,0 +1,63 @@
+@use '../../../../public/assets/styles/variables.scss' as var;
+@use '../../../../public/assets/styles/mixins.scss';
+
+.privacy_policy {
+    width: 100%;
+    background: linear-gradient(45deg, rgba(28, 28, 28, 1) 35%, rgba(8, 70, 59, 1) 100%);
+    padding: 145px clamp(20px, 7vw, 96px);
+    display: flex;
+    justify-content: center;
+}
+
+.content_wrapper {
+    width: 100%;
+    max-width: 1440px;
+}
+
+.privacy_wrapper {
+    @include mixins.karla4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-inline: clamp(20px, 7vw, 120px);
+}
+
+h2 {
+    @include mixins.fira7;
+    font-size: 64px;
+    color: var.$color-primary;
+    margin-bottom: 64px;
+}
+
+h5 {
+    @include mixins.karla7;
+    font-size: 19px;
+}
+
+p,
+li {
+    color: var.$color-primary;
+}
+
+p {
+    margin-bottom: 24px;
+}
+
+ul {
+    margin: 24px 0;
+}
+
+@media (max-width: 700px) {
+    .privacy_policy {
+        padding-inline: 20px;
+    }
+
+    .privacy_wrapper {
+        padding-inline: 0;
+    }
+
+    h2 {
+        font-size: clamp(1.5rem, 8vw, 3rem);
+        margin-bottom: 40px;
+    }
+}

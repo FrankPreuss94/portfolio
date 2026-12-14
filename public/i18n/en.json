@@ -123,5 +123,21 @@
         "questionsText": "For questions or notices, please contact me at",
         "dateLabel": "Date",
         "dateValue": "14 December 2026"
+    },
+    "privacyPolicy": {
+        "title": "Privacy Policy",
+        "controllerHeading": "Controller",
+        "visitsHeading": "Visiting this website",
+        "visitsText": "This website is hosted by STRATO GmbH, Otto-Ostrowski-Straße 7, 10249 Berlin, Germany. When you visit, STRATO records visitors' IP addresses in server log files to detect and prevent attacks. STRATO stores these IP addresses for a maximum of seven days.",
+        "languageHeading": "Language preference",
+        "languageText": "Your selected language is stored in your browser's local storage under “portfolio-language” so it can be remembered on your next visit. This preference is not sent to me.",
+        "formHeading": "Contact form",
+        "formText": "When you use the contact form, your name, email address, and message are sent to me by email so I can respond to your inquiry. I use these details only to handle your request and delete them afterwards unless a legal retention obligation applies. The email delivery provider processes the details to transmit your message.",
+        "emailHeading": "Contact by email",
+        "emailText": "If you email me, I process your email address and message to respond to your inquiry. I keep this correspondence only as long as needed to handle the inquiry and any related record-keeping obligations.",
+        "rightsHeading": "Your rights",
+        "rightsText": "Under applicable data protection law, you may have the right to request access to, correction or deletion of your personal data, restriction of processing, and data portability, and to object to certain processing. You may also lodge a complaint with a data protection supervisory authority. For questions, contact me at preuss.frank.94@gmail.com.",
+        "dateLabel": "Last updated",
+        "dateValue": "14 December 2026"
     }
 }

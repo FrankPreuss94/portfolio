@@ -123,5 +123,21 @@
         "questionsText": "Bei Fragen oder für Mitteilungen erreichst du mich unter",
         "dateLabel": "Stand",
         "dateValue": "14. Dezember 2026"
+    },
+    "privacyPolicy": {
+        "title": "Datenschutzerklärung",
+        "controllerHeading": "Verantwortlicher",
+        "visitsHeading": "Besuch dieser Website",
+        "visitsText": "Diese Website wird bei der STRATO GmbH, Otto-Ostrowski-Straße 7, 10249 Berlin, gehostet. Beim Besuch erfasst STRATO die IP-Adressen der Besucher in Server-Logfiles, um Angriffe zu erkennen und abzuwehren. STRATO speichert diese IP-Adressen höchstens sieben Tage.",
+        "languageHeading": "Spracheinstellung",
+        "languageText": "Deine gewählte Sprache wird im lokalen Speicher deines Browsers unter „portfolio-language“ abgelegt, damit sie bei deinem nächsten Besuch erhalten bleibt. Diese Einstellung wird nicht an mich übermittelt.",
+        "formHeading": "Kontaktformular",
+        "formText": "Wenn du das Kontaktformular nutzt, werden dein Name, deine E-Mail-Adresse und deine Nachricht per E-Mail an mich gesendet, damit ich deine Anfrage beantworten kann. Ich nutze diese Angaben ausschließlich zur Bearbeitung deiner Anfrage und lösche sie anschließend, sofern keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Der E-Mail-Dienstleister verarbeitet die Angaben zur Übermittlung deiner Nachricht.",
+        "emailHeading": "Kontakt per E-Mail",
+        "emailText": "Wenn du mir eine E-Mail schreibst, verarbeite ich deine E-Mail-Adresse und Nachricht, um deine Anfrage zu beantworten. Ich bewahre die Korrespondenz nur so lange auf, wie es für die Bearbeitung der Anfrage und damit verbundene Aufbewahrungspflichten nötig ist.",
+        "rightsHeading": "Deine Rechte",
+        "rightsText": "Nach dem Datenschutzrecht hast du gegebenenfalls das Recht auf Auskunft, Berichtigung oder Löschung deiner personenbezogenen Daten, Einschränkung der Verarbeitung und Datenübertragbarkeit sowie das Recht, bestimmten Verarbeitungen zu widersprechen. Außerdem kannst du dich bei einer Datenschutzaufsichtsbehörde beschweren. Bei Fragen kannst du mich unter preuss.frank.94@gmail.com kontaktieren.",
+        "dateLabel": "Stand",
+        "dateValue": "14. Dezember 2026"
     }
 }
