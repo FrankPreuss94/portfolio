@@ -1,9 +1,10 @@
 import { Component, inject } from '@angular/core';
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
+import { TranslatePipe } from '@ngx-translate/core';
 import { CustomValidators } from '../../services/custom-validators';
 
 @Component({
-  imports: [ReactiveFormsModule],
+  imports: [ReactiveFormsModule, TranslatePipe],
   selector: 'app-contact',
   styleUrl: './contact.scss',
   templateUrl: './contact.html',
@@ -47,11 +48,11 @@ export class Contact {
     if (!this.canSubmit) return;
 
     if (name.invalid) {
-      this.submitError = 'Name needs at least 3 letters.';
+      this.submitError = 'contact.errors.name';
     } else if (email.invalid) {
-      this.submitError = 'Please enter a valid email address.';
+      this.submitError = 'contact.errors.email';
     } else if (message.invalid) {
-      this.submitError = 'Message needs at least 3 letters.';
+      this.submitError = 'contact.errors.message';
     } else {
       this.submitError = '';
     }

@@ -1,7 +1,7 @@
 <section class="testimonials">
     <div class="content_wrapper">
         <div class="testimonials_wrapper">
-            <h2>What my colleagues say about me</h2>
+            <h2>{{ 'testimonials.title' | translate }}</h2>
             <div class="carousel_wrapper">
                 <div
                     class="carousel"
@@ -18,26 +18,26 @@
                         >
                             <div class="quote_mark"></div>
                             <p class="testimonial_text">
-                                {{ testimonial.text }}
+                                {{ testimonial.text | translate }}
                             </p>
                             <div class="testimonial_author">
                                 <div class="line"></div>
-                                <p>{{ testimonial.author }}</p>
+                                <p>{{ testimonial.author }} - {{ 'testimonials.teamPartner' | translate }} ({{ testimonial.project }})</p>
                             </div>
                         </div>
                     }
                 </div>
                 <div class="carousel_buttons">
-                    <button class="arrow_button" (click)="previous()" aria-label="Previous testimonial">
-                        <img src="./assets/images/arrow_back.png" alt="Previous" />
+                    <button class="arrow_button" (click)="previous()" [attr.aria-label]="'testimonials.previous' | translate">
+                        <img src="./assets/images/arrow_back.png" [alt]="'testimonials.previous' | translate" />
                     </button>
                     <div class="dots">
                         @for (testimonial of testimonials; track $index) {
                             <span class="dot" [class.active]="activeIndex === $index"></span>
                         }
                     </div>
-                    <button class="arrow_button" (click)="next()" aria-label="Next testimonial">
-                        <img src="./assets/images/arrow_forward.png" alt="Next" />
+                    <button class="arrow_button" (click)="next()" [attr.aria-label]="'testimonials.next' | translate">
+                        <img src="./assets/images/arrow_forward.png" [alt]="'testimonials.next' | translate" />
                     </button>
                 </div>
             </div>

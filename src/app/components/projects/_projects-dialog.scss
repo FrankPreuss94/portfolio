@@ -5,9 +5,7 @@ dialog {
     width: 1248px;
     height: 656px;
     margin: auto;
-    background: linear-gradient(45deg,
-            rgba(28, 28, 28, 1) 35%,
-            rgba(8, 70, 59, 1) 100%);
+    background: linear-gradient(45deg, rgba(28, 28, 28, 1) 35%, rgba(8, 70, 59, 1) 100%);
     border: none;
     border-radius: 30px;
     padding: 64px 80px;
@@ -119,6 +117,7 @@ dialog {
             img {
                 width: 24px;
                 height: 24px;
+                margin-right: 4px;
             }
         }
     }
@@ -215,7 +214,6 @@ dialog {
 }
 
 @media (max-width: 1200px) {
-
     dialog {
         width: calc(100vw - 24px);
         height: min(656px, calc(100dvh - 24px));
@@ -266,9 +264,7 @@ dialog {
     }
 
     .description_wrapper {
-
         .name_id {
-
             h2 {
                 font-size: clamp(88px, 10.7vw, 128px);
             }
@@ -279,7 +275,6 @@ dialog {
         }
 
         .description {
-
             h5 {
                 font-size: clamp(20px, 2vw, 24px);
             }
@@ -292,7 +287,6 @@ dialog {
 }
 
 @media (max-width: 800px) {
-
     dialog {
         width: calc(100vw - 8px);
         height: calc(100dvh - 8px);
@@ -336,7 +330,6 @@ dialog {
         flex: none;
 
         .name_id {
-
             h2 {
                 font-size: clamp(56px, 18vw, 72px);
                 margin: 0;
@@ -349,7 +342,6 @@ dialog {
         }
 
         .description {
-
             h5 {
                 font-size: 20px;
                 margin-bottom: 12px;

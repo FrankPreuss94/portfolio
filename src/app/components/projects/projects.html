@@ -2,11 +2,11 @@
     <div class="content_wrapper">
         <div class="projects_wrapper">
             <div class="portfolio_wrapper">
-                <p class="section_title">Portfolio</p>
+                <p class="section_title">{{ 'projects.sectionTitle' | translate }}</p>
                 <div class="portfolio">
-                    <h2>Featured Projects</h2>
+                    <h2>{{ 'projects.title' | translate }}</h2>
                     <div class="projects_intro">
-                        <p>Explore a selection of my work here - Interact with projects to see my skills in action.</p>
+                        <p>{{ 'projects.intro' | translate }}</p>
                     </div>
 
                     <div class="project_list">
@@ -50,8 +50,8 @@
                                         </div>
 
                                         <div class="description">
-                                            <h5>What is this project about?</h5>
-                                            <p>{{ selectedProject.description }}</p>
+                                            <h5>{{ 'projects.dialogHeading' | translate }}</h5>
+                                            <p>{{ selectedProject.description | translate }}</p>
                                         </div>
 
                                         <div class="tech_stack">
@@ -72,7 +72,7 @@
                                             /></a>
 
                                             <a href="{{ selectedProject.liveTest }}" target="_blank"
-                                                >Live Test <img src="./assets/images/arrow_outward_primary.png" alt=""
+                                                >{{ 'projects.liveTest' | translate }} <img src="./assets/images/arrow_outward_primary.png" alt=""
                                             /></a>
                                         </div>
                                     </div>
@@ -85,8 +85,8 @@
                                 </div>
                                 <div class="scoll_buttons">
                                     <button (click)="nextProject()" class="next">
-                                        Next project
-                                        <img src="./assets/images/arrow_forward_primary.png" alt="next project" />
+                                        {{ 'projects.nextProject' | translate }}
+                                        <img src="./assets/images/arrow_forward_primary.png" [alt]="'projects.nextProject' | translate" />
                                     </button>
                                 </div>
                             }

@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { TranslatePipe } from '@ngx-translate/core';
 
 interface Project {
     id: number;
@@ -11,7 +12,7 @@ interface Project {
 }
 
 @Component({
-    imports: [],
+    imports: [TranslatePipe],
     selector: 'app-projects',
     styleUrl: './projects.scss',
     templateUrl: './projects.html',
@@ -24,8 +25,7 @@ export class Projects {
             id: 1,
             projectName: 'Join',
             previewImg: './assets/images/projects/join.png',
-            description:
-                'Task manager inspired by the Kanban System. Create and organize tasks using drag and drop functions, assign users and categories.',
+            description: 'projects.items.join.description',
             tech: ['Angular', 'TypeScript', 'HTML', 'CSS', 'Firebase'],
             github: 'https://github.com/FrankPreuss94/Join',
             liveTest: 'https://join.frank-preuss.de/',
@@ -34,8 +34,7 @@ export class Projects {
             id: 2,
             projectName: 'El Pollo Loco',
             previewImg: './assets/images/projects/el_pollo_loco.png',
-            description:
-                'Jump, run and throw game based on object-oriented approach. Help Pepe to find coins and tabasco salsa to fight against the crazy hen.',
+            description: 'projects.items.elPolloLoco.description',
             tech: ['HTML', 'CSS', 'JavaScript'],
             github: 'https://github.com/FrankPreuss94/El_pollo_loco',
             liveTest: 'https://elpolloloco.frank-preuss.de/',

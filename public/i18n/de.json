@@ -37,5 +37,64 @@
         "bubbleLine1": "Ich lerne",
         "bubbleLine2": "besonders gern dazu",
         "growthMindset": "Lernbereitschaft"
+    },
+    "projects": {
+        "sectionTitle": "Portfolio",
+        "title": "Ausgewählte Projekte",
+        "intro": "Hier findest du eine Auswahl meiner Arbeiten. Entdecke die Projekte und lerne meine Fähigkeiten kennen.",
+        "dialogHeading": "Worum geht es in diesem Projekt?",
+        "liveTest": "Live-Demo",
+        "nextProject": "Nächstes Projekt",
+        "items": {
+            "join": {
+                "description": "Ein Aufgabenmanager nach dem Kanban-Prinzip. Erstelle und organisiere Aufgaben per Drag-and-drop und weise ihnen Nutzer und Kategorien zu."
+            },
+            "elPolloLoco": {
+                "description": "Ein Jump-and-Run-Spiel mit objektorientiertem Ansatz. Hilf Pepe dabei, Münzen und Tabasco-Salsa zu finden, um gegen das verrückte Huhn zu kämpfen."
+            }
+        }
+    },
+    "testimonials": {
+        "title": "Was meine Teamkollegen über mich sagen",
+        "teamPartner": "Teamkollege",
+        "previous": "Vorheriges Testimonial",
+        "next": "Nächstes Testimonial",
+        "items": {
+            "sven": {
+                "text": "Frank hat eine besondere Ausstrahlung. Wenn er einen Raum betritt, motiviert er schnell die Menschen um sich herum. Seine Kommunikation ist immer klar und auf den Punkt. Außerdem findet er für Probleme passende Lösungen. Man kann ihm jede Aufgabe anvertrauen: Er behält den Überblick und bringt Dinge zuverlässig zu Ende. Herausforderungen sieht er als Möglichkeit, sich weiterzuentwickeln und Neues zu lernen. Während eines Bootcamps durfte ich fünf Wochen mit Frank an unserem eigenen Kanban-Board arbeiten. Mit ihm im Team kann man beruhigt ins Wochenende gehen, weil das Projekt bei ihm in guten Händen ist."
+            },
+            "ron": {
+                "text": "Kein Problem ist für Frank zu groß. Er geht Aufgaben lösungsorientiert, kreativ und gründlich an. Außerdem ist er sehr zuverlässig: Wenn er sagt, dass er sich um etwas kümmert, kann man sich darauf verlassen. Mit seiner ruhigen Art trägt er zu einer angenehmen und produktiven Teamatmosphäre bei. Während eines Frontend-Bootcamps habe ich fünf Wochen mit ihm an einer Kanban-Anwendung gearbeitet. Dank seines Einsatzes ist das Ergebnis deutlich besser geworden, als es ohne ihn möglich gewesen wäre."
+            },
+            "hermann": {
+                "text": "Die Zusammenarbeit mit Frank an unserem Reiseblog war eine tolle Erfahrung. Er ist sehr zuverlässig: Wenn er eine Aufgabe übernimmt, weiß ich, dass sie pünktlich und sorgfältig erledigt wird. Sein sauberer und gut strukturierter Code machte es leichter, das Projekt weiterzuentwickeln und zu pflegen. Dabei merkt man, wie viel Sorgfalt er in seine Arbeit steckt. Auch menschlich arbeite ich gern mit Frank zusammen: Er ist freundlich, teamorientiert und immer hilfsbereit. Wir hatten viel Spaß bei der Arbeit und ich würde jederzeit wieder mit ihm zusammenarbeiten."
+            }
+        }
+    },
+    "contact": {
+        "sectionTitle": "Kontakt",
+        "title": "Lass uns zusammenarbeiten",
+        "subtitle": "Gibt es ein Problem zu lösen?",
+        "intro": "Schreib mir, wonach du suchst. Ich freue mich darauf, deine Projekte mit meiner Arbeit zu unterstützen.",
+        "callToAction": "Du suchst einen Frontend-Entwickler?",
+        "callToActionHighlight": "Dann lass uns sprechen!",
+        "nameLabel": "Wie heißt du?",
+        "namePlaceholder": "Dein Name",
+        "nameMissing": "Dein Name fehlt noch",
+        "emailLabel": "Wie lautet deine E-Mail-Adresse?",
+        "emailPlaceholder": "deine@email.de",
+        "emailMissing": "Deine E-Mail-Adresse fehlt noch",
+        "messageLabel": "Wie kann ich dir helfen?",
+        "messagePlaceholder": "Hallo Frank, ich interessiere mich für ...",
+        "messageMissing": "Was möchtest du entwickeln lassen?",
+        "privacyBefore": "Ich habe die",
+        "privacyLink": "Datenschutzerklärung",
+        "privacyAfter": "gelesen und stimme der beschriebenen Verarbeitung meiner Daten zu.",
+        "submit": "Sag Hallo ;)",
+        "errors": {
+            "name": "Der Name muss mindestens 3 Buchstaben enthalten.",
+            "email": "Bitte gib eine gültige E-Mail-Adresse ein.",
+            "message": "Die Nachricht muss mindestens 3 Buchstaben enthalten."
+        }
     }
 }

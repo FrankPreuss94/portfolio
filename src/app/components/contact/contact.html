@@ -2,58 +2,55 @@
     <div class="content_wrapper">
         <div class="contact_wrapper">
             <div class="text_wrapper">
-                <p class="section_title">Contact me</p>
-                <h2>Let's work together</h2>
-                <h5>Got a problem to solve?</h5>
-                <p>Encourage people to contact you and describe what role you are interested in. Show that you will add
-                    value to their projects through your work. <br><br>
-
-                    Need a Frontend developer? <span>Let's talk!</span></p>
+                <p class="section_title">{{ 'contact.sectionTitle' | translate }}</p>
+                <h2>{{ 'contact.title' | translate }}</h2>
+                <h5>{{ 'contact.subtitle' | translate }}</h5>
+                <p>{{ 'contact.intro' | translate }} <br /><br />
+                    {{ 'contact.callToAction' | translate }} <span>{{ 'contact.callToActionHighlight' | translate }}</span></p>
 
             </div>
             <form class="forms_wrapper" [formGroup]="contactForm" (ngSubmit)="onSubmit($event)" novalidate>
                 <div class="form_row" [class.has-error]="showNameError">
-                    <h5>Whats's your name?</h5>
+                    <h5>{{ 'contact.nameLabel' | translate }}</h5>
                     <input
                         formControlName="name"
-                        [placeholder]="showNameError ? 'Oops! it seems your name is missing' : 'Your name goes here'"
+                        [placeholder]="showNameError ? ('contact.nameMissing' | translate) : ('contact.namePlaceholder' | translate)"
                         type="text"
                         (focus)="showNameError = false"
                         (blur)="onNameBlur()"
                     >
                 </div>
                 <div class="form_row" [class.has-error]="showEmailError">
-                    <h5>Whats's your email?</h5>
+                    <h5>{{ 'contact.emailLabel' | translate }}</h5>
                     <input
                         formControlName="email"
-                        [placeholder]="showEmailError ? 'Hoppla! your email is required' : 'youremail@email.com'"
+                        [placeholder]="showEmailError ? ('contact.emailMissing' | translate) : ('contact.emailPlaceholder' | translate)"
                         type="email"
                         (focus)="showEmailError = false"
                         (blur)="onEmailBlur()"
                     >
                 </div>
                 <div class="form_row" [class.has-error]="showMessageError">
-                    <h5>How can I help you?</h5>
+                    <h5>{{ 'contact.messageLabel' | translate }}</h5>
                     <input
                         formControlName="message"
-                        [placeholder]="showMessageError ? 'What do you need to develop?' : 'Hello Frank, i am interested in...'"
+                        [placeholder]="showMessageError ? ('contact.messageMissing' | translate) : ('contact.messagePlaceholder' | translate)"
                         type="text"
                         (focus)="showMessageError = false"
                         (blur)="onMessageBlur()"
                     >
                 </div>
-                <div class="form_error" role="alert" aria-live="polite">{{ submitError }}</div>
+                <div class="form_error" role="alert" aria-live="polite">{{ submitError | translate }}</div>
                 <div class="privacy">
                     <label class="privacy_check_wrap">
                         <input class="privacy_check" type="checkbox" formControlName="privacy" name="privacy-policy" id="privacy-policy">
                     </label>
                     <div class="privacy_text">
-                        <p>I've read the <a href="">privacy policy</a> and agree to the processing of my data as
-                            outlined.</p>
+                        <p>{{ 'contact.privacyBefore' | translate }} <a href="">{{ 'contact.privacyLink' | translate }}</a> {{ 'contact.privacyAfter' | translate }}</p>
                     </div>
                 </div>
                 <div class="submit">
-                    <button type="submit" [disabled]="!canSubmit">Say Hello ;)</button>
+                    <button type="submit" [disabled]="!canSubmit">{{ 'contact.submit' | translate }}</button>
                 </div>
             </form>
         </div>
