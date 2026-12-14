@@ -91,6 +91,7 @@
         "privacyLink": "privacy policy",
         "privacyAfter": "and agree to the processing of my data as outlined.",
         "submit": "Say Hello ;)",
+        "mockSuccess": "Your message has been sent successfully.",
         "errors": {
             "name": "Name must contain at least 3 letters.",
             "email": "Please enter a valid email address.",

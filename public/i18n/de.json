@@ -91,6 +91,7 @@
         "privacyLink": "Datenschutzerklärung",
         "privacyAfter": "gelesen und stimme der beschriebenen Verarbeitung meiner Daten zu.",
         "submit": "Sag Hallo ;)",
+        "mockSuccess": "Deine Nachricht wurde erfolgreich versendet.",
         "errors": {
             "name": "Der Name muss mindestens 3 Buchstaben enthalten.",
             "email": "Bitte gib eine gültige E-Mail-Adresse ein.",

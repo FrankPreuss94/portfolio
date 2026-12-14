@@ -53,6 +53,11 @@
                     <button type="submit" [disabled]="!canSubmit">{{ 'contact.submit' | translate }}</button>
                 </div>
             </form>
+            @if (showSuccessToast) {
+                <div class="success_toast" role="status" aria-live="polite">
+                    {{ 'contact.mockSuccess' | translate }}
+                </div>
+            }
         </div>
     </div>
 </section>

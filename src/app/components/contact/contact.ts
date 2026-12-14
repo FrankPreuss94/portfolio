@@ -15,6 +15,8 @@ export class Contact {
   showEmailError = false;
   showMessageError = false;
   submitError = '';
+  showSuccessToast = false;
+  private toastTimeout?: ReturnType<typeof setTimeout>;
 
   private customValidators = inject(CustomValidators);
 
@@ -56,6 +58,20 @@ export class Contact {
       this.submitError = 'contact.errors.message';
     } else {
       this.submitError = '';
+      this.contactForm.reset();
+      this.showNameError = false;
+      this.showEmailError = false;
+      this.showMessageError = false;
+      this.showSuccessToast = true;
+
+      if (this.toastTimeout) {
+        clearTimeout(this.toastTimeout);
+      }
+
+      this.toastTimeout = setTimeout(() => {
+        this.showSuccessToast = false;
+        this.toastTimeout = undefined;
+      }, 4000);
     }
   }
 }

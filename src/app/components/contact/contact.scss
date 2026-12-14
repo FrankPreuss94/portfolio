@@ -19,6 +19,42 @@
     width: 100%;
     display: flex;
     gap: 64px;
+    position: relative;
+}
+
+.success_toast {
+    position: fixed;
+    left: 50%;
+    bottom: 24px;
+    z-index: 2000;
+    width: min(420px, calc(100vw - 32px));
+    padding: 16px 20px;
+    border: 1px solid var.$color-primary;
+    border-radius: 16px;
+    background: rgba(28, 28, 28, 0.96);
+    color: white;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    @include mixins.karla4;
+    transform: translateX(-50%);
+    animation: toast_lifecycle 4s ease-in-out forwards;
+}
+
+@keyframes toast_lifecycle {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, calc(100% + 24px));
+    }
+
+    12%,
+    88% {
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(-50%, calc(100% + 24px));
+    }
 }
 
 .text_wrapper {
@@ -276,5 +312,9 @@
         .submit {
             margin-top: 8px;
         }
+    }
+
+    .success_toast {
+        bottom: 16px;
     }
 }
