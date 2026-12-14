@@ -96,5 +96,32 @@
             "email": "Bitte gib eine gültige E-Mail-Adresse ein.",
             "message": "Die Nachricht muss mindestens 3 Buchstaben enthalten."
         }
+    },
+    "footer": {
+        "role": "Webentwickler",
+        "location": "Essen, Deutschland",
+        "legalNotice": "Impressum"
+    },
+    "legalNotice": {
+        "title": "Impressum",
+        "imprint": "Angaben gemäß Impressum",
+        "contactHeading": "Kontaktdaten zum Portfolio",
+        "emailLabel": "E-Mail",
+        "acceptanceHeading": "Zustimmung zu den Bedingungen",
+        "acceptanceText": "Mit dem Zugriff auf Portfolio und dessen Nutzung erkennst du die folgenden Bedingungen sowie gegebenenfalls weitere Richtlinien, Leitlinien oder Änderungen an, die von Zeit zu Zeit veröffentlicht werden. Die aufgeführten Studierenden können diese Bedingungen jederzeit und ohne vorherige Ankündigung ändern.",
+        "scopeHeading": "Geltungsbereich und Rechte am Produkt",
+        "scopeText": "Portfolio wurde als studentisches Gruppenprojekt im Rahmen eines Webentwicklungs-Bootcamps bei der Developer Akademie GmbH entwickelt. Es dient Bildungszwecken und ist nicht für eine umfangreiche private oder geschäftliche Nutzung vorgesehen. Daher können wir keine durchgehende Verfügbarkeit, Zuverlässigkeit, Richtigkeit oder sonstige Qualitätsmerkmale garantieren.",
+        "designText": "Das Design von Portfolio ist Eigentum der Developer Akademie GmbH. Die nicht autorisierte Nutzung, Vervielfältigung, Änderung, Verbreitung oder Nachbildung des Designs ist untersagt.",
+        "rightsHeading": "Eigentumsrechte",
+        "rightsText": "Mit Ausnahme des Designs, das der Developer Akademie GmbH gehört, behalten die aufgeführten Studierenden sämtliche Eigentumsrechte an Portfolio. Dazu zählen auch zugehörige urheberrechtlich geschützte Inhalte, Marken und sonstige geschützte Informationen.",
+        "useHeading": "Nutzung des Produkts",
+        "useText": "Portfolio darf nur für rechtmäßige Zwecke und im Einklang mit den geltenden Gesetzen und Vorschriften genutzt werden. Die Nutzung für rechtswidrige Aktivitäten oder zur Belästigung, Schädigung, Bedrohung oder Einschüchterung anderer Personen ist untersagt. Für deine Interaktionen mit anderen Nutzern von Portfolio bist du allein verantwortlich.",
+        "liabilityHeading": "Gewährleistungsausschluss und Haftungsbeschränkung",
+        "liabilityText": "Portfolio wird ohne Gewährleistung jeglicher Art bereitgestellt, weder ausdrücklich noch stillschweigend. Dies umfasst unter anderem die stillschweigenden Gewährleistungen der Marktgängigkeit, der Eignung für einen bestimmten Zweck und der Nichtverletzung von Rechten Dritter. Die aufgeführten Studierenden und die Developer Akademie haften nicht für unmittelbare oder mittelbare Schäden, Neben-, Sonder-, Folge- oder exemplarische Schäden. Dazu zählen unter anderem entgangene Gewinne, Verlust von Geschäftswert, Nutzung, Daten oder sonstige immaterielle Verluste, die durch die Nutzung oder Leistung von Portfolio entstehen oder damit zusammenhängen, selbst wenn auf die Möglichkeit solcher Schäden hingewiesen wurde.",
+        "indemnityHeading": "Freistellung",
+        "indemnityText": "Du erklärst dich damit einverstanden, die aufgeführten Studierenden, die Developer Akademie sowie deren verbundene Unternehmen, Partner, Führungskräfte, Geschäftsführer, Beauftragte und Mitarbeitende von sämtlichen Ansprüchen, Forderungen, Verlusten, Schäden, Kosten und Haftungsverpflichtungen (einschließlich angemessener Anwaltskosten) freizustellen und schadlos zu halten, die aus deiner Nutzung von Portfolio oder einem Verstoß gegen diesen Rechtshinweis entstehen.",
+        "questionsText": "Bei Fragen oder für Mitteilungen erreichst du mich unter",
+        "dateLabel": "Stand",
+        "dateValue": "14. Dezember 2026"
     }
 }
