@@ -200,6 +200,11 @@
     font-size: 18px;
     text-decoration: none;
 
+    span {
+        color: inherit;
+        transition: color 0.15s ease;
+    }
+
     img {
         display: none;
     }
